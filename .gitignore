@@ -1,0 +1,114 @@
+# Bytecode and interpreter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+/.venv/
+/venv/
+/env/
+/envs/
+/ENV/
+
+# IDE and local editor state
+.vscode/
+.idea/
+.pydevproject
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime outputs
+*.log
+logs/
+log/
+runs/
+outputs/
+wandb/
+lightning_logs/
+tensorboard_log/
+events.out.tfevents*
+*.pid
+
+# Local experiment outputs and checkpoints
+checkpoints/
+ckpts/
+eval_result/
+predictions/
+submissions/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Downloaded or linked model weights
+Qwen*/
+qwen*/
+Qwen*-Instruct
+Qwen*.tar*
+*.gguf
+
+# Large/local datasets. Keep only intentionally tiny examples.
+dataset/*
+!dataset/_smoke_sft_json/
+!dataset/_smoke_sft_json/**
+
+# Generated media/data shards
+*.jpg
+*.jpeg
+*.mp4
+*.png.tmp
+*.pcd
+*.npy
+*.npz
+*.lmdb
+*.mdb
+*.tfrecord
+*.tfrecord-*
+*.parquet
+*.arrow
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# Project-local generated data directories
+raw/
+prepared/
+manifests/
+metric_cache/
+sensor_blobs/
+navsim_logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Scheduler and cluster artifacts
+*.bsub
+slurm-*.out
+nohup.out

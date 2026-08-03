@@ -1,0 +1,4 @@
+# 注册因果 MCQ two-turn 盲选 agent-loop。
+# 由 grpo 脚本 actor_rollout_ref.rollout.agent.agent_loop_config_path 指向本文件。
+- name: blind_mcq_agent
+  _target_: tools.verl_agent_loops.blind_mcq_agent_loop.BlindMcqAgentLoop

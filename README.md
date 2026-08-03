@@ -4,7 +4,7 @@ Official implementation of **Deferred Exposure of Future Trajectories for Verifi
 
 **Reason from the scene first. Reveal candidate trajectories second. Verify the decision exactly.**
 
-Paper: Coming soon · Model: Coming soon · Data: Coming soon
+Paper: Coming soon · [Model](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF) · [Data](https://huggingface.co/datasets/hzxllll/AD-MCQ)
 
 ## 🧭 Contents
 
@@ -25,14 +25,16 @@ Paper: Coming soon · Model: Coming soon · Data: Coming soon
 ## 🔥 Updates
 
 - `[Aug 2026]` Prepared the DEFT-RLVR training, distillation, and evaluation code for public release.
-- Paper, model checkpoints, and processed data will be linked here after their public release.
+- Model checkpoints and AD-MCQ data are available on Hugging Face; the paper link will be added after release.
 
 ## 📖 Overview
 
 Vision-language-action models commonly use chain-of-thought supervision to improve autonomous-driving reasoning. When the teacher sees the logged ground-truth future trajectory before reasoning, however, it can rationalize the revealed outcome instead of deriving a decision from scene evidence. We call this failure mode **trajectory anchoring bias**.
 
 <p align="center">
-  <img src="assets/readme/motivation.png" width="900" alt="Ground-truth trajectory exposure can induce post-hoc rationalization and hallucination." />
+  <a href="assets/readme/motivation.pdf">
+    <img src="assets/readme/motivation.png" width="900" alt="Ground-truth trajectory exposure can induce post-hoc rationalization and hallucination." />
+  </a>
 </p>
 
 DEFT-RLVR introduces two components:
@@ -43,7 +45,9 @@ DEFT-RLVR introduces two components:
 The two turns are optimized jointly with GRPO. Exact MCQ correctness supplies the outcome reward, while an optional question-specific rubric supervises the candidate-blind reasoning process. The RL stage starts directly from the base VLM; no cold-start SFT is required.
 
 <p align="center">
-  <img src="assets/readme/framework.png" width="1000" alt="AD-MCQ construction and the two-turn DEFT-RLVR framework." />
+  <a href="assets/readme/framework.pdf">
+    <img src="assets/readme/framework.png" width="1000" alt="AD-MCQ construction and the two-turn DEFT-RLVR framework." />
+  </a>
 </p>
 
 The prompts used by the released pipeline are **ground-truth-leak-free**: the teacher, policy, and rubric judge never receive the oracle trajectory or oracle option. `oracle_letter` is used only inside the reward function to score the final choice.
@@ -64,13 +68,17 @@ On AD-MCQ-500, DEFT-RLVR improves both trajectory selection and candidate-blind 
 `CFS` is the causal-faithfulness score for the candidate-blind rationale. `HLD` measures consistency between the high-level decision and the selected trajectory.
 
 <p align="center">
-  <img src="assets/readme/rl_dynamics.png" width="900" alt="Training dynamics of the Qwen3-VL-8B-Instruct RLVR variants." />
+  <a href="assets/readme/rl_dynamics.pdf">
+    <img src="assets/readme/rl_dynamics.png" width="900" alt="Training dynamics of the Qwen3-VL-8B-Instruct RLVR variants." />
+  </a>
 </p>
 
 The learned capability also transfers across candidate-set constructions: DEFT-RLVR outperforms training-free DEFT across all 20 evaluated combinations of candidate count and hard-negative similarity.
 
 <p align="center">
-  <img src="assets/readme/candidate_robustness.png" width="620" alt="Robustness across candidate counts and hard-negative similarity settings." />
+  <a href="assets/readme/candidate_robustness.pdf">
+    <img src="assets/readme/candidate_robustness.png" width="620" alt="Robustness across candidate counts and hard-negative similarity settings." />
+  </a>
 </p>
 
 ## ⚙️ Installation
@@ -108,8 +116,8 @@ Additional runtime notes:
 | Resource | Release status | Expected local location |
 |---|---|---|
 | Paper | Coming soon | — |
-| DEFT-RLVR checkpoints | Coming soon | `${MODEL_ROOT}/` |
-| DEFT-RLVR processed data | Coming soon | `../DEFT-RLVR-data/` |
+| DEFT-RLVR checkpoints | [Hugging Face](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF) | `${MODEL_ROOT}/` |
+| AD-MCQ data | [Hugging Face](https://huggingface.co/datasets/hzxllll/AD-MCQ) | `../DEFT-RLVR-data/` |
 | Base policy | Qwen3-VL-8B-Instruct | `${MODEL_ROOT}/` |
 | Teacher | Qwen3.5-397B-A17B | `${MODEL_ROOT}/` |
 | Rubric judge | Qwen3.6-35B-A3B | `${MODEL_ROOT}/` |
@@ -242,7 +250,7 @@ bash scripts/eval/run_mcq500_valonly_local.sh
 ## 📁 Repository Layout
 
 ```text
-assets/readme/             Paper figures used by this README
+assets/readme/             High-resolution previews and vector PDFs from the paper
 dataset_utils/             Prompt preprocessing utilities
 docs/                      Methodology and evaluation notes
 scripts/

@@ -33,7 +33,7 @@ Vision-language-action models commonly use chain-of-thought supervision to impro
 
 <p align="center">
   <a href="assets/readme/motivation.pdf">
-    <img src="assets/readme/motivation.png" width="900" alt="Ground-truth trajectory exposure can induce post-hoc rationalization and hallucination." />
+    <img src="assets/readme/motivation.svg" width="900" alt="Ground-truth trajectory exposure can induce post-hoc rationalization and hallucination." />
   </a>
 </p>
 
@@ -46,7 +46,7 @@ The two turns are optimized jointly with GRPO. Exact MCQ correctness supplies th
 
 <p align="center">
   <a href="assets/readme/framework.pdf">
-    <img src="assets/readme/framework.png" width="1000" alt="AD-MCQ construction and the two-turn DEFT-RLVR framework." />
+    <img src="assets/readme/framework.svg" width="1000" alt="AD-MCQ construction and the two-turn DEFT-RLVR framework." />
   </a>
 </p>
 
@@ -69,7 +69,7 @@ On AD-MCQ-500, DEFT-RLVR improves both trajectory selection and candidate-blind 
 
 <p align="center">
   <a href="assets/readme/rl_dynamics.pdf">
-    <img src="assets/readme/rl_dynamics.png" width="900" alt="Training dynamics of the Qwen3-VL-8B-Instruct RLVR variants." />
+    <img src="assets/readme/rl_dynamics.svg" width="900" alt="Training dynamics of the Qwen3-VL-8B-Instruct RLVR variants." />
   </a>
 </p>
 
@@ -77,7 +77,7 @@ The learned capability also transfers across candidate-set constructions: DEFT-R
 
 <p align="center">
   <a href="assets/readme/candidate_robustness.pdf">
-    <img src="assets/readme/candidate_robustness.png" width="620" alt="Robustness across candidate counts and hard-negative similarity settings." />
+    <img src="assets/readme/candidate_robustness.svg" width="620" alt="Robustness across candidate counts and hard-negative similarity settings." />
   </a>
 </p>
 
@@ -250,7 +250,7 @@ bash scripts/eval/run_mcq500_valonly_local.sh
 ## 📁 Repository Layout
 
 ```text
-assets/readme/             High-resolution previews and vector PDFs from the paper
+assets/readme/             Vector SVG previews and source PDFs from the paper
 dataset_utils/             Prompt preprocessing utilities
 docs/                      Methodology and evaluation notes
 scripts/

@@ -4,7 +4,7 @@ Official implementation of **Deferred Exposure of Future Trajectories for Verifi
 
 **Reason from the scene first. Reveal candidate trajectories second. Verify the decision exactly.**
 
-Paper: Coming soon · [Model](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF) · [Data](https://huggingface.co/datasets/hzxllll/AD-MCQ)
+[Paper](https://arxiv.org/abs/2608.01755) · [Model](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF) · [Data](https://huggingface.co/datasets/hzxllll/AD-MCQ)
 
 ## 🧭 Contents
 
@@ -24,8 +24,8 @@ Paper: Coming soon · [Model](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF)
 
 ## 🔥 Updates
 
-- `[Aug 2026]` Prepared the DEFT-RLVR training, distillation, and evaluation code for public release.
-- Model checkpoints and AD-MCQ data are available on Hugging Face; the paper link will be added after release.
+- `[Aug 4, 2026]` Released the DEFT-RLVR code, model checkpoints, and AD-MCQ data.
+- `[Aug 3, 2026]` Released the [DEFT-RLVR paper](https://arxiv.org/abs/2608.01755) on arXiv.
 
 ## 📖 Overview
 
@@ -115,7 +115,7 @@ Additional runtime notes:
 
 | Resource | Release status | Expected local location |
 |---|---|---|
-| Paper | Coming soon | — |
+| Paper | [arXiv:2608.01755](https://arxiv.org/abs/2608.01755) | — |
 | DEFT-RLVR checkpoints | [Hugging Face](https://huggingface.co/hzxllll/DEFT-RLVR-model-HF) | `${MODEL_ROOT}/` |
 | AD-MCQ data | [Hugging Face](https://huggingface.co/datasets/hzxllll/AD-MCQ) | `../DEFT-RLVR-data/` |
 | Base policy | Qwen3-VL-8B-Instruct | `${MODEL_ROOT}/` |
@@ -282,11 +282,11 @@ If you use DEFT-RLVR in your research, please cite:
 @article{huang2026deftrlvr,
   title   = {Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs},
   author  = {Zixuan Huang and Yang Zhou and Kaixuan Wang and Guli Zhang and Hongyan Xie and Yakun Zhu and Hao Geng and Yikun Ban and Deqing Wang},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2608.01755},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2608.01755}
 }
 ```
-
-The arXiv identifier and final publication metadata will be added after release.
 
 ## 📄 License
 

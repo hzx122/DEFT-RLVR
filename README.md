@@ -279,12 +279,11 @@ third_party/
 If you use DEFT-RLVR in your research, please cite:
 
 ```bibtex
-@article{huang2026deftrlvr,
-  title   = {Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs},
-  author  = {Zixuan Huang and Yang Zhou and Kaixuan Wang and Guli Zhang and Hongyan Xie and Yakun Zhu and Hao Geng and Yikun Ban and Deqing Wang},
-  journal = {arXiv preprint arXiv:2608.01755},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2608.01755}
+@article{huang2026deferred,
+  title={Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs},
+  author={Huang, Zixuan and Zhou, Yang and Wang, Kaixuan and Zhang, Guli and Xie, Hongyan and Zhu, Yakun and Geng, Hao and Ban, Yikun and Wang, Deqing},
+  journal={arXiv preprint arXiv:2608.01755},
+  year={2026}
 }
 ```
 

@@ -24,6 +24,7 @@ Official implementation of **Deferred Exposure of Future Trajectories for Verifi
 
 ## 🔥 Updates
 
+- `[Dec 3, 2026]` DEFT-RLVR has been accepted to **AAAI 2027**.
 - `[Aug 4, 2026]` Released the DEFT-RLVR code, model checkpoints, and AD-MCQ data.
 - `[Aug 3, 2026]` Released the [DEFT-RLVR paper](https://arxiv.org/abs/2608.01755) on arXiv.
 
